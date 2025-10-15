@@ -1,0 +1,192 @@
+.influencer{
+    font-weight: bold;
+    font-size: 24px;
+    color: #3A3A3A;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 120px;
+    margin-right: 120px;
+    margin-top: 50px;
+}
+.list-item{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+li a{
+    color: #3A3A3A;
+    text-decoration: none;
+}
+.camara{
+    margin-top: 51px;
+    margin-left: 120px;
+    margin-right: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+.camara-png{
+    position: absolute;
+}
+.title{
+    font-weight: bold;
+    font-size: 52px;
+    color: #3A3A3A;
+}
+.decription{
+    color: #6C6C6C;
+}
+.Popular-Collection{
+    color: #6C6C6C;
+}
+.preebook{
+    background-color: #E02C6D;
+    color: #FFFFFF;
+    padding:20px 22px;
+    border-radius: 42px;
+    height: 44px;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+}
+
+main{
+    justify-content: center;
+    margin-left: 230px;
+    margin-right: 150px;
+    text-align: center;
+}
+.company-logos{
+    margin: 50px auto;
+    width: 1110px;
+    height: 110px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+}
+.logo{
+    gap: 50px;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+}
+.Popular-Collection{
+    font-weight: 800;
+    font-size: 28px;
+}
+.cards{
+    background-color: #FFFFFF;
+    height: 476px;
+    width: 329px;
+    
+    padding: 15px;
+    margin-top: 60px;
+    box-shadow: 1px 1px 1px 2px #0000001d
+    
+}
+.peow{
+    text-align: left;
+    margin-left: 10px;
+    color: #3A3A3A;
+}
+.grid{
+    display: grid;
+    grid-template-columns:repeat(3, 1fr)
+}
+.tool-box{
+    display: flex;
+    justify-content: space-between;
+    width: 1110px;
+    height: 270px;
+    margin-top: 120px;
+    margin-left: 165px;
+    margin-right: 165px;
+}
+.Featured{
+    text-align: left;
+    margin-left: 0px;
+    font-weight: bold;
+    font-size: 38px;
+}
+.card-detale{
+    color: #6C6C6C;
+}
+
+.Join{
+    padding: 20px 24px;
+    background-color: #E02C6D;
+    width: 160px;
+    height: 44px;
+    color: #FFFFFF;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    justify-content: center;
+}
+.amet{
+    color: #6C6C6C;
+    font-weight: bold;
+    font-size: 16px;
+}
+.kowsar{
+    width: 610px;
+    height: 224px;
+    text-align: left;
+}
+.influencer{
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 24px;
+}
+.copyright{
+    font-weight: bold;
+    font-size: 14px;
+    color: #ffffff85;
+}
+
+footer{
+    background-color: #0A0826;
+    text-align: center;
+    padding: 70px;
+    margin-top: 70px;
+}
+@media  screen and (max-width:576px) {
+    .nav, .camara{
+        flex-direction: column-reverse;
+        margin-left: 0px;
+        width: 100%;
+        text-align: center;
+    }
+    .title{
+        font-weight: 600;
+        font-size: 34px;
+        width: 100%;
+        text-align: center;
+    }
+    .company-logos{
+        display: grid;
+        grid-template-columns: repeat(2);
+        margin-left: 0px;
+        width: 100%;
+        justify-content: center;
+    }
+    .grid{
+        text-align: left;
+        margin-left: -50px;
+        width: 100%;
+        gap: 10px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        justify-content: center;
+    }
+    .tool-box{
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+}
